@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: shortener
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/shortener_db}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:supersecret}
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+
+  mvc:
+    problemdetails:
+      enabled: true
+
+shortener:
+  base-url: ${BASE_URL:http://localhost:8080}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}

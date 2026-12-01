@@ -3,7 +3,7 @@
 REST API that turns long URLs into 7-character short links, redirects visitors and counts clicks.
 Built with Spring Boot 4 and Kotlin, backed by PostgreSQL.
 
-Frontend: [apa-frontend](https://github.com/IainMosima/apa-frontend) (Vue 3).
+Frontend: [url-shortener-frontend](https://github.com/IainMosima/url-shortener-frontend) (Vue 3).
 
 ```
 POST /api/v1/urls  {"original_url": "https://github.com/ps5-linux/ps5-linux-loader"}
